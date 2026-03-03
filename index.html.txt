@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tim Allen | Geospatial Analyst</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+    header {
+      background: #020617;
+      padding: 30px;
+      text-align: center;
+    }
+    h1 { margin: 0; font-size: 2.5em; }
+    h2 { color: #38bdf8; }
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      font-size: 0.9em;
+    }
+    a { color: #38bdf8; text-decoration: none; }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Tim Allen</h1>
+  <p>Geospatial Analyst (QGIS Specialist)</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I am a geospatial analyst specializing in QGIS-based spatial analysis, mapping,
+      and AI-ready data preparation. I transform complex geographic datasets into
+      clear, accurate, and actionable insights.
+    </p>
+  </div>
+
+  <h2>Core Expertise</h2>
+  <div class="card">
+    <ul>
+      <li>Spatial Data Processing & Cleaning</li>
+      <li>Raster & Vector Analysis</li>
+      <li>Georeferencing & Digitization</li>
+      <li>AI Dataset Preparation & Annotation</li>
+      <li>Thematic Mapping & Visualization</li>
+    </ul>
+  </div>
+
+  <h2>Tools & Technologies</h2>
+  <div class="card">
+    <p>QGIS, ArcGIS, Python (basic), Excel, Google Sheets, GeoJSON, Shapefiles</p>
+  </div>
+
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Land Use Classification Mapping</h3>
+    <p>Developed a multi-layer land use map using satellite data and QGIS.</p>
+  </div>
+
+  <div class="card">
+    <h3>Environmental Spatial Analysis</h3>
+    <p>Analyzed vegetation patterns and produced insight-driven reports.</p>
+  </div>
+
+  <div class="card">
+    <h3>Urban Infrastructure Mapping</h3>
+    <p>Digitized road networks and created clean datasets for planning.</p>
+  </div>
+
+  <h2>Why Choose Me</h2>
+  <div class="card">
+    <ul>
+      <li>AI-ready geospatial data experience</li>
+      <li>High accuracy and attention to detail</li>
+      <li>Fast turnaround</li>
+      <li>Strong data organization skills</li>
+    </ul>
+  </div>
+
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: tim.allen.gis@email.com</p>
+    <p>LinkedIn: <a href="#">linkedin.com/in/tim-allen-gis</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Tim Allen | Geospatial Analyst</p>
+</footer>
+
+</body>
+</html>
